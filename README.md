@@ -148,7 +148,7 @@ Version note: In FMI repos, "v0.1" usually means “first working end-to-end rel
 
 <!-- AUTO-GENERATED-INDEX:START -->
 
-_Last updated: `2026-12-21T10:02:05Z`_
+_Last updated: `2026-12-22T09:48:23Z`_
 
 Total public repos indexed for **@instance001**: **72**
 
